@@ -1,3 +1,5 @@
+# Getting Started
+
 ## Installation
 
 The Counterparty Mirror is a Claude Skill. It runs inside Claude (claude.ai, Claude Code, or any Claude-powered client that supports skills).
